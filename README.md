@@ -16,7 +16,7 @@
 | ☕ **Back-end** | Java (em aprendizado) |
 | 🖧 **Infraestrutura** | Redes, Protocolos, Firewalls, Switches, Roteadores |
 | 🗄️ **Banco de Dados** | MySQL, PostgreSQL (em aprendizado) |
-| 🔧 **Ferramentas** | Git, GitHub, VS Code, IntelliJ IDEA |
+| 🔧 **Ferramentas** | Git, GitHub, IntelliJ IDEA |
 
 ---
 
